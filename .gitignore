@@ -1,0 +1,21 @@
+# Build output
+bpsim
+bpsim.exe
+*.o
+
+# Python
+__pycache__/
+
+# Local reference material
+.course/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Personal notes
+PROJECT_NOTES.pdf
+
+docs/report.pdf
